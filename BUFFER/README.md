@@ -42,13 +42,13 @@ You need [KiCad](https://www.kicad.org/download/) 10 or newer (free).
 
 ## 3. Stages for BUFFER Gate
 
-### 1. Kicad Design for BUFFER Gate(current)
+### 1. Kicad Design for BUFFER Gate
 - LED choice : No LED on the board. It's a breadboard part, so you can add your own LED.
 - PCB Design : The gate symbol, pin names and truth table are printed on it
 - Chip : SN74LVC1G34
 - Board size : 21 x 14 mm
 
-### 2. PCBway check
+### 2. PCBway check(current)
 
 ### 3. Manufacturing
 
