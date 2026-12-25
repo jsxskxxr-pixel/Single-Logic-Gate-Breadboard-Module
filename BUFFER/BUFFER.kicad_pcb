@@ -1390,7 +1390,7 @@
 			(justify left bottom mirror)
 		)
 	)
-	(gr_text "By: Kimmi Lim Qiao Zhen"
+	(gr_text "MICE PRODUCTIONS"
 		(at 158.55 101.6 0)
 		(layer "User.13")
 		(uuid "834c4cd1-33bc-4e0e-ae04-204e86cee8c3")
