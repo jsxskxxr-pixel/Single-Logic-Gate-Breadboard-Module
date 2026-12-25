@@ -12,7 +12,7 @@ Attempting to manufacture a single logic gate module for breadboards as I have n
 5. Physical Tests
 
 **Status**
-Kicad Design Stage for BUFFER Gate. Will keep you guys updated!
+Manufacturing Review for BUFFER Gate. Will keep you guys updated!
 
 ## 3. Versions
 
@@ -20,7 +20,7 @@ Kicad Design Stage for BUFFER Gate. Will keep you guys updated!
 
 | Gate | Chip | Status |
 |------|------|--------|
-| [BUFFER](https://github.com/jsxskxxr-pixel/Single-Logic-Gate-Breadboard-Module/blob/main/BUFFER/README.md) | SN74LVC1G34 | Kicad Design Stage |
+| [BUFFER](https://github.com/jsxskxxr-pixel/Single-Logic-Gate-Breadboard-Module/blob/main/BUFFER/README.md) | SN74LVC1G34 | Manufacturer Review |
 | AND | SN74LVC1G08 | Not started |
 | OR | SN74LVC1G32 | Not started |
 
